@@ -42,10 +42,10 @@ runs:
         node-version: lts/*
         cache: npm
 
-    - run: npm ci
+    - run: npm ci --ignore-scripts
       shell: bash
 
-    - run: npx eslint .  # without --fix to avoid unstaged changes that block git flow init
+    - run: npx --no-install eslint .  # without --fix to avoid unstaged changes that block git flow init
       shell: bash
 
     - run: npm run test:unit
