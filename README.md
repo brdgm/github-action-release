@@ -3,6 +3,8 @@ github-action-release
 
 Composite GitHub Action to release and deploy a brdgm.me application.
 
+Dependency installation uses `npm ci --ignore-scripts`; the project must build without install lifecycle scripts and include ESLint in its dependencies.
+
 Usage example:
 
 ```yaml
